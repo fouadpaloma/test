@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "product-design-lead",
+    "title": "Product Design Lead",
+    "department": "Design",
+    "location": "Remote / Global",
+    "type": "Full-time",
+    "description": "Design elegant payments experiences across wallets, commerce and enterprise flows. Own product quality from concept to launch within a global fintech ecosystem.",
+    "responsibilities": [
+      "Lead design systems and interface experiences for consumer and enterprise products.",
+      "Translate complex payment journeys into simplified, polished interactions.",
+      "Collaborate closely with product, engineering, and compliance to deliver trust-centered design.",
+      "Mentor other designers and shape our product design culture."
+    ],
+    "requirements": [
+      "7+ years of product design experience, ideally in fintech or payments.",
+      "Proven experience launching cross-border or crypto-enabled products.",
+      "Strong visual, interaction, and systems thinking skills.",
+      "Comfort working in a fast-moving team with high design standards."
+    ]
+  },
+  {
+    "slug": "backend-engineer-payments",
+    "title": "Backend Engineer, Payments",
+    "department": "Engineering",
+    "location": "New York, NY",
+    "type": "Full-time",
+    "description": "Build robust infrastructure for payment authorization, settlement, and crypto custody. Focus on reliability, security, and seamless cross-border scaling.",
+    "responsibilities": [
+      "Develop APIs and event-driven services for payments and wallet infrastructure.",
+      "Optimize transaction flows for low latency and high resiliency.",
+      "Partner with security and compliance to maintain industry-grade controls.",
+      "Drive code quality through peer review, testing, and observability."
+    ],
+    "requirements": [
+      "5+ years of backend engineering experience with distributed systems.",
+      "Experience in payments, banking, or crypto infrastructure is strongly preferred.",
+      "Fluent in TypeScript, Go, Python, or similar server-side languages.",
+      "Deep understanding of API design, databases, and service orchestration."
+    ]
+  }
+]
