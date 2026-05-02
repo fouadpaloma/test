@@ -41,6 +41,8 @@ export function ApplyModal({ job, open, onClose }: ApplyModalProps) {
     onClose();
   };
 
+  if (!open || !job) return null;
+
   useEffect(() => {
     if (status !== 'success') return;
     if (!open) return;
@@ -51,8 +53,6 @@ export function ApplyModal({ job, open, onClose }: ApplyModalProps) {
 
     return () => window.clearTimeout(timer);
   }, [status, open]);
-
-  if (!open || !job) return null;
 
   const handleFileChange = (event: ChangeEvent<HTMLInputElement>) => {
     const file = event.target.files?.[0];
